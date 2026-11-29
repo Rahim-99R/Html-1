@@ -70,3 +70,7 @@ list-style: none;
     height: 100%;
     border: none;
 }
+
+#footer{
+    margin-left: 10px;
+}

@@ -1,0 +1,30 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+#Sidebar{
+    float: left;
+    background-color: darkgrey;
+    width: 10%;
+    height: 100vh;
+}
+
+#Content{
+    float: right;
+    background-color: pink;
+    width: 90%;
+    height: 100vh;
+}
+
+iframe{
+    width: 100%;
+    height: 100vh;
+}
+
+#Sidebar ul li a{
+    text-decoration: none;
+}
+#Sidebar ul li{
+    padding: 10px;
+}
