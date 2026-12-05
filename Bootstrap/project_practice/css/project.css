@@ -1,0 +1,30 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+#Header{
+    background-color: chartreuse ;
+    width: 100%;
+    height: auto;
+}
+
+#logo{
+    flex-shrink: 0;
+}
+ #logo img{
+     width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: block;
+ }
+
+ nav{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0px 20px;
+
+}
