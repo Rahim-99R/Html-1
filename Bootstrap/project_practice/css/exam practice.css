@@ -1,0 +1,22 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+#sidebar{
+    float: left;
+    background-color:greenyellow;
+    height: 100vh;
+    width: 10%;
+    padding: 5px;
+}
+ ul li{
+    text-decoration: none;
+    text-align: center;
+ }
+#content{
+    float: right;
+    background-color: blueviolet;
+    height: 100vh;
+    width: 90%;
+}
