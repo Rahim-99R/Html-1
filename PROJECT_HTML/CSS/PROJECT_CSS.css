@@ -1,0 +1,56 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+#Header{
+    background-color: rgb(16, 119, 150);
+    width: 100%;
+    height: auto;}
+
+#logo{ flex-shrink: 0;}
+
+#logo img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: block;
+}
+
+nav{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0px 20px;}
+    
+#menu ul{
+list-style: none;
+display: flex ;
+gap: 20px; ;
+}
+#menu {
+    margin-left: auto;
+}
+
+#menu ul li{
+list-style: none;
+}
+
+#menu ul li a{
+    text-decoration: none;
+    color: greenyellow;
+    transition: 0.3s;
+}
+
+#menu li a:hover{
+    background-color: rgb(197, 17, 182);
+    color: tomato;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+iframe{
+    width: 100%;
+    height: 100vh;
+}
