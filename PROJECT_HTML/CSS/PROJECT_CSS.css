@@ -76,3 +76,21 @@ iframe{
     text-align: center;
     border-radius: 5px;
 }
+
+#fb ul{
+    list-style: none;
+    
+}
+#fb ul li{
+box-sizing: border-box;
+ border: 5px solid rgb(8, 100, 238);
+}
+#fb ul li a {
+    text-decoration: none;
+    padding: 10px;
+
+}
+
+#fb ul li img{
+    padding: 10px;
+}
