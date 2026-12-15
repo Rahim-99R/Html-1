@@ -2,391 +2,546 @@
 <html lang="en">
 
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Square Food &amp; Beverage Limited</title>
 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!-- This page is fully styled below. You can remove the PROJECT_CSS.css link;
+         if you keep it, put it BEFORE this style block. -->
+    <link rel="stylesheet" href="CSS/PROJECT_CSS.css">
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-  <link rel="stylesheet" href="CSS/PROJECT_CSS.css">
-  <!-- 
-  <style>
-    .video-box {
-      width: 300px;
-      height: 300px;
-      border: 10px solid black;
-      padding: 5px;
-      box-sizing: border-box;
-    }
+    <style>
+        :root {
+            --brand: #1b6b3a;
+            /* change this one color to restyle the whole page */
+            --brand-dark: #124b28;
+            --soft: #f3f7f4;
+            --line: #dfe6e1;
+        }
 
-    .video-box iframe {
-      width: 100%;
-      height: 180px;
-    }
+        body {
+            background: #fff;
+            color: #212529;
+        }
 
-    .heading {
-    background-color: #0d6efd;
-    color: white;
-    padding: 10px;
-    text-align: center;
-    border-radius: 5px;
-}
-  </style> -->
-  <title>PROJECT</title>
+        /* ---------- Top header ---------- */
+        .site-top {
+            padding: 12px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .site-top img {
+            max-height: 64px;
+            width: auto;
+        }
+
+        .site-top .tagline {
+            color: var(--brand);
+            font-weight: 600;
+        }
+
+        /* ---------- Navbar ---------- */
+        .main-nav {
+            background: var(--brand);
+        }
+
+        .main-nav .nav-link,
+        .main-nav .navbar-brand {
+            color: #fff;
+            padding: 14px 16px;
+            font-weight: 500;
+        }
+
+        .main-nav .nav-link:hover,
+        .main-nav .nav-link:focus,
+        .main-nav .nav-link.show {
+            background: var(--brand-dark);
+            color: #fff;
+        }
+
+        .main-nav .dropdown-menu {
+            border: 0;
+            border-radius: 0;
+            margin-top: 0;
+            background: var(--brand-dark);
+        }
+
+        .main-nav .dropdown-item {
+            color: #fff;
+            padding: 9px 18px;
+        }
+
+        .main-nav .dropdown-item:hover {
+            background: var(--brand);
+            color: #fff;
+        }
+
+        @media (min-width: 992px) {
+            .main-nav .dropdown:hover>.dropdown-menu {
+                display: block;
+            }
+        }
+
+        .navbar-toggler {
+            border-color: rgba(255, 255, 255, .6);
+        }
+
+        .navbar-toggler-icon {
+            filter: invert(1);
+        }
+
+        /* ---------- Section headings ---------- */
+        .heading {
+            background: var(--brand);
+            color: #fff;
+            padding: 10px;
+            margin: 0 0 12px;
+            text-align: center;
+            border-radius: 5px;
+            font-size: 1.15rem;
+        }
+
+        .side-block {
+            margin-bottom: 24px;
+        }
+
+        /* ---------- Video ---------- */
+        .video-wrap {
+            border: 3px solid var(--line);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* ---------- Facebook list ---------- */
+        #fb ul,
+        #fly ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        #fb li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 8px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        #fb li:last-child {
+            border-bottom: 2;
+        }
+
+        #fb img {
+            width: 52px;
+            height: 52px;
+            object-fit: cover;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        #fb a {
+            color: var(--brand);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        #fb .followers {
+            display: block;
+            font-size: .75rem;
+            color: #6c757d;
+        }
+
+        /* ---------- Follow us ---------- */
+        #fly ul {
+            display: flex;
+            justify-content: center;
+            gap: 22px;
+            padding: 6px 0;
+        }
+
+        #fly a {
+            color: var(--brand);
+        }
+
+        #fly a:hover {
+            color: var(--brand-dark);
+        }
+
+        /* ---------- Carousel ---------- */
+        #mainCarousel .carousel-item img {
+            height: 380px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* ---------- Product slider ---------- */
+        .product-slider {
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .product-track {
+            display: flex;
+            width: max-content;
+            animation: scroll-products 30s linear infinite;
+        }
+
+        .product-slider:hover .product-track {
+            animation-play-state: paused;
+        }
+
+        .product {
+            width: 200px;
+            padding: 0 8px;
+            flex-shrink: 0;
+        }
+
+        .product .card {
+            height: 100%;
+            border-color: var(--line);
+        }
+
+        .product .card-img-top {
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .product .btn-primary,
+        .product .btn-primary:hover {
+            background: var(--brand);
+            border-color: var(--brand);
+        }
+
+        @keyframes scroll-products {
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .product-track {
+                animation: none;
+            }
+        }
+
+        /* ---------- Brands grid ---------- */
+        .brand-tile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            height: 100%;
+            padding: 16px 8px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--soft);
+            color: var(--brand);
+            font-weight: 600;
+            text-decoration: none;
+            text-align: center;
+            transition: box-shadow .2s;
+        }
+
+        .brand-tile:hover {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, .12);
+            color: var(--brand-dark);
+        }
+
+        .brand-tile img {
+            width: 100%;
+            height: 80px;
+            object-fit: contain;
+        }
+
+        /* ---------- Footer ---------- */
+        .site-footer {
+            margin-top: 40px;
+            padding: 18px 0;
+            background: var(--brand);
+            color: #fff;
+            text-align: center;
+        }
+
+        .site-footer a {
+            color: #fff;
+            text-decoration: none;
+            padding: 0 10px;
+        }
+
+        .site-footer a:hover {
+            text-decoration: underline;
+        }
+
+        .site-footer .sep {
+            opacity: .6;
+        }
+
+        /* ---------- Frame for Table / Form links ---------- */
+        iframe[name="R1"] {
+            display: block;
+            width: 100%;
+            height: 600px;
+            border: 0;
+        }
+
+        @media (max-width: 767.98px) {
+            #mainCarousel .carousel-item img {
+                height: 220px;
+            }
+        }
+    </style>
 </head>
 
 <body>
-  <div class="nav container">
-    <div id="Header">
-      <nav>
-        <div id="logo"><img src="Images/Capture logo.PNG" alt=" logo"> </div>
-        <div id="menu">
-          <ul>
-            <li><a href="PROJECT_HTML.html" target="R1">Home</a></li>
-            <li><a href="#">Vision</a></li>
-            <li><a href="PROJECT_TABLE.html" target="R1">Table</a></li>
-            <li><a href="PROJECT_FORM.html" target="R1">Form</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Gallery</a></li>
-            <li><a href="" target="">Contact</a></li>
-          </ul>
 
+    <!-- ===== TOP HEADER ===== -->
+    <header class="site-top">
+        <div class="container d-flex align-items-center justify-content-between flex-wrap gap-2">
+            <img src="Images/Capture logo.PNG" alt="Square Group logo">
+            <div class="tagline fs-5">Square Food &amp; Beverage Limited</div>
         </div>
+    </header>
 
-      </nav>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg main-nav">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+                aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-    </div>
-  </div>
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav w-100">
+                    <li class="nav-item"><a class="nav-link" href="PROJECT_HTML.html" target="R1">Home</a></li>
 
-  <div class="container">
-    <div class="row">
-      <div class="col-md-4">
-        <div class="video-box">
-          <h3 class="heading">About Square Group</h3>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">About SFBL</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Founder Chairman's Profile</a></li>
+                            <li><a class="dropdown-item" href="#">Message from Chairman</a></li>
+                            <li><a class="dropdown-item" href="#">Mission</a></li>
+                            <li><a class="dropdown-item" href="#">Quality Assurance</a></li>
+                            <li><a class="dropdown-item" href="#">Sister Concern</a></li>
+                        </ul>
+                    </li>
 
-          <iframe src="https://www.youtube.com/embed/mQ_idoFl1YU" title="YouTube video player" allowfullscreen>
-          </iframe>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#brands" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">Our Brands</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Radhuni</a></li>
+                            <li><a class="dropdown-item" href="#">Ruchi</a></li>
+                            <li><a class="dropdown-item" href="#">Chashi</a></li>
+                            <li><a class="dropdown-item" href="#">Chopstick</a></li>
+                            <li><a class="dropdown-item" href="#">Aaram</a></li>
+                            <li><a class="dropdown-item" href="#">Radhuni's Kitchen</a></li>
+                            <li><a class="dropdown-item" href="#">All Brands</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">SFBL in Media</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">TV Commercials</a></li>
+                            <li><a class="dropdown-item" href="#">TV Programs</a></li>
+                            <li><a class="dropdown-item" href="#">Press Releases</a></li>
+                            <li><a class="dropdown-item" href="#">Achievement</a></li>
+                            <li><a class="dropdown-item" href="#">Press Advertisements</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="#">Global Presence</a></li>
+                    <li class="nav-item"><a class="nav-link" href="PROJECT_TABLE.html" target="R1">Table</a></li>
+                    <li class="nav-item"><a class="nav-link" href="PROJECT_FORM.html" target="R1">Form</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Career @ SFBL</a></li>
+                    <li class="nav-item ms-lg-auto"><a class="nav-link" href="#">Contact Us</a></li>
+                </ul>
+            </div>
         </div>
-      </div>
+    </nav>
 
+    <!-- ===== MAIN ===== -->
+    <main class="container my-4">
+        <div class="row g-4">
 
-      <div class="col-8">
-        <div id="carouselExampleDark" class="carousel carousel-dark slide" data-bs-ride="carousel">
-          <div class="carousel-indicators">
-            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
-              aria-current="true" aria-label="Slide 1"></button>
-            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"
-              aria-label="Slide 2"></button>
-            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2"
-              aria-label="Slide 3"></button>
-          </div>
-          <div class="carousel-inner">
-            <div class="carousel-item active" data-bs-interval="10000">
-              <img src="IMAGES/(1).jpg" class="d-block w-100" alt="i1">
-              <div class="carousel-caption d-none d-md-block">
-                <h5>First slide label</h5>
-                <p>Some representative placeholder content for the first slide.</p>
-              </div>
+            <!-- LEFT SIDEBAR -->
+            <aside class="col-12 col-lg-3">
+
+                <section class="side-block">
+                    <h3 class="heading">About Square Group</h3>
+                    <div class="video-wrap ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/mQ_idoFl1YU" title="About Square Group video"
+                            allowfullscreen></iframe>
+                    </div>
+                </section>
+
+                <section class="side-block py-3">
+                    <h3 class="heading">Facebook Pages</h3>
+                    <div id="fb">
+                        <ul>
+                            <li>
+                                <img src="IMAGES/Radhuni.jpg" alt="Radhuni">
+                                <div><a href="https://www.facebook.com/radhuni.spices">Radhuni</a>
+                                    <span class="followers">492.1K followers</span></div>
+                            </li>
+                            <li>
+                                <img src="IMAGES/Radhuni's Kitchen.jpg" alt="Radhuni's Kitchen">
+                                <div><a href="https://www.facebook.com/Radhuniskitchenbd">Radhuni's Kitchen</a>
+                                    <span class="followers">4.9K followers</span></div>
+                            </li>
+                            <li>
+                                <img src="IMAGES/RUCHI.jpg" alt="Ruchi">
+                                <div><a href="https://www.facebook.com/ruchi.square">RUCHI</a>
+                                    <span class="followers">487.9K followers</span></div>
+                            </li>
+                            <li>
+                                <img src="IMAGES/Chopstick Noodles.jpg" alt="Chopstick Noodles">
+                                <div><a href="https://www.facebook.com/Chopstick.Noodles">Chopstick Noodles</a>
+                                    <span class="followers">224.7K followers</span></div>
+                            </li>
+                            <li>
+                                <img src="IMAGES/Chashi.jpg" alt="Chashi Staple">
+                                <div><a href="https://www.facebook.com/chashistaple">Chashi Staple</a>
+                                    <span class="followers">215.4K followers</span></div>
+                            </li>
+                            <li >
+                                <img src="IMAGES/Aaram Juice.png" alt="Aaram Juice">
+                                <div><a href="https://www.facebook.com/aaramjuice">Aaram Juice</a>
+                                    <span class="followers">69K followers</span></div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="side-block my-3">
+                    <h3 class="heading">Follow Us</h3>
+                    <div id="fly">
+                        <ul>
+                            <li><a href="http://www.facebook.com/ruchi.square" aria-label="Facebook"><i
+                                        class="fa-brands fa-facebook fa-2xl"></i></a></li>
+                            <li><a href="http://www.linkedin.com/company/square-consumer-products-ltd-?trk=tabs_biz_home"
+                                    aria-label="LinkedIn"><i class="fa-brands fa-square-linkedin fa-2xl"></i></a></li>
+                            <li><a href="http://www.youtube.com/user/radhunibd" aria-label="YouTube"><i
+                                        class="fa-brands fa-square-youtube fa-2xl"></i></a></li>
+                        </ul>
+                    </div>
+                </section>
+            </aside>
+
+            <!-- RIGHT CONTENT -->
+            <div class="col-12 col-lg-9">
+
+                <!-- Banner carousel -->
+                <div id="mainCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="3"
+                            aria-label="Slide 4"></button>
+                        <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="4"
+                            aria-label="Slide 5"></button>
+                        <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="5"
+                            aria-label="Slide 6"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active" data-bs-interval="5000"><img src="IMAGES/(1).jpg"
+                                class="d-block w-100" alt="Slide 1"></div>
+                        <div class="carousel-item" data-bs-interval="5000"><img src="IMAGES/(2).jpg"
+                                class="d-block w-100" alt="Slide 2"></div>
+                        <div class="carousel-item"><img src="IMAGES/(3).png" class="d-block w-100" alt="Slide 3">
+                        </div>
+                        <div class="carousel-item"><img src="IMAGES/(4).jpg" class="d-block w-100" alt="Slide 4">
+                        </div>
+                        <div class="carousel-item"><img src="IMAGES/(5).png" class="d-block w-100" alt="Slide 5">
+                        </div>
+                        <div class="carousel-item"><img src="IMAGES/(6).jpeg" class="d-block w-100" alt="Slide 6">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+
+                <!-- Products slider -->
+                <section class="mb-4">
+                    <h3 class="heading">Our Products</h3>
+                    <div class="product-slider">
+                        <div class="product-track">
+
+                            <!-- Set A -->
+                            <div class="product"><div class="card"><img src="IMAGES/s chashi 1.jpg" class="card-img-top" alt="Product One"><div class="card-body text-center"><h5>Product One</h5><p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 230</p><button class="btn btn-primary">Buy Now</button></div></div></div>
+                            <div class="product"><div class="card"><img src="IMAGES/s ruchi 2.jpg" class="card-img-top" alt="Product Two"><div class="card-body text-center"><h5>Product Two</h5><p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 150</p><button class="btn btn-primary">Buy Now</button></div></div></div>
+                            <div class="product"><div class="card"><img src="IMAGES/s chopstick 3.png" class="card-img-top" alt="Product Three"><div class="card-body text-center"><h5>Product Three</h5><p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 190</p><button class="btn btn-primary">Buy Now</button></div></div></div>
+                            <div class="product"><div class="card"><img src="IMAGES/s holud 4.png" class="card-img-top" alt="Product Four"><div class="card-body text-center"><h5>Product Four</h5><p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 68</p><button class="btn btn-primary">Buy Now</button></div></div></div>
+                            <div class="product"><div class="card"><img src="IMAGES/s morich 5.png" class="card-img-top" alt="Product Five"><div class="card-body text-center"><h5>Product Five</h5><p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 220</p><button class="btn btn-primary">Buy Now</button></div></div></div>
+                            <div class="product"><div class="card"><img src="IMAGES/s oil 7.jpg" class="card-img-top" alt="Product Six"><div class="card-body text-center"><h5>Product Six</h5><p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 200</p><button class="btn btn-primary">Buy Now</button></div></div></div>
+
+                            <!-- Set B: copy of Set A for a seamless loop -->
+                            <div class="product" aria-hidden="true"><div class="card"><img src="IMAGES/s chashi 1.jpg" class="card-img-top" alt=""><div class="card-body text-center"><h5>Product One</h5><p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 230</p><button class="btn btn-primary" tabindex="-1">Buy Now</button></div></div></div>
+                            <div class="product" aria-hidden="true"><div class="card"><img src="IMAGES/s ruchi 2.jpg" class="card-img-top" alt=""><div class="card-body text-center"><h5>Product Two</h5><p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 150</p><button class="btn btn-primary" tabindex="-1">Buy Now</button></div></div></div>
+                            <div class="product" aria-hidden="true"><div class="card"><img src="IMAGES/s chopstick 3.png" class="card-img-top" alt=""><div class="card-body text-center"><h5>Product Three</h5><p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 190</p><button class="btn btn-primary" tabindex="-1">Buy Now</button></div></div></div>
+                            <div class="product" aria-hidden="true"><div class="card"><img src="IMAGES/s holud 4.png" class="card-img-top" alt=""><div class="card-body text-center"><h5>Product Four</h5><p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 68</p><button class="btn btn-primary" tabindex="-1">Buy Now</button></div></div></div>
+                            <div class="product" aria-hidden="true"><div class="card"><img src="IMAGES/s morich 5.png" class="card-img-top" alt=""><div class="card-body text-center"><h5>Product Five</h5><p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 220</p><button class="btn btn-primary" tabindex="-1">Buy Now</button></div></div></div>
+                            <div class="product" aria-hidden="true"><div class="card"><img src="IMAGES/s oil 7.jpg" class="card-img-top" alt=""><div class="card-body text-center"><h5>Product Six</h5><p><i class="fa-solid fa-bangladeshi-taka-sign"></i> 200</p><button class="btn btn-primary" tabindex="-1">Buy Now</button></div></div></div>
+
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Brands grid -->
+                <section id="brands">
+                    <h3 class="heading">Our Brands</h3>
+                    <div class="row row-cols-2 row-cols-md-3 g-3">
+                        <div class="col"><a class="brand-tile" href="#"><img src="IMAGES/Radhuni.jpg" alt="Radhuni">Radhuni</a></div>
+                        <div class="col"><a class="brand-tile" href="#"><img src="IMAGES/RUCHI.jpg" alt="Ruchi">Ruchi</a></div>
+                        <div class="col"><a class="brand-tile" href="#"><img src="IMAGES/Chashi.jpg" alt="Chashi">Chashi</a></div>
+                        <div class="col"><a class="brand-tile" href="#"><img src="IMAGES/Chopstick Noodles.jpg" alt="Chopstick">Chopstick</a></div>
+                        <div class="col"><a class="brand-tile" href="#"><img src="IMAGES/Aaram Juice.png" alt="Aaram">Aaram</a></div>
+                        <div class="col"><a class="brand-tile" href="#"><img src="IMAGES/Radhuni's Kitchen.jpg" alt="Radhuni's Kitchen">Radhuni's Kitchen</a></div>
+                    </div>
+                </section>
             </div>
-            <div class="carousel-item" data-bs-interval="2000">
-              <img src="IMAGES/(2).jpg" class="d-block w-100" alt="i2">
-              <div class="carousel-caption d-none d-md-block">
-                <h5>Second slide label</h5>
-                <p>Some representative placeholder content for the second slide.</p>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <img src="IMAGES/(3).png" class="d-block w-100" alt="i3">
-              <div class="carousel-caption d-none d-md-block">
-                <h5>Third slide label</h5>
-                <p>Some representative placeholder content for the third slide.</p>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <img src="IMAGES/(4).jpg" class="d-block w-100" alt="i4">
-              <div class="carousel-caption d-none d-md-block">
-                <h5>Third slide label</h5>
-                <p>Some representative placeholder content for the third slide.</p>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <img src="IMAGES/(5).png" class="d-block w-100" alt="i5">
-              <div class="carousel-caption d-none d-md-block">
-                <h5>Third slide label</h5>
-                <p>Some representative placeholder content for the third slide.</p>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <img src="IMAGES/(6).jpeg" class="d-block w-100" alt="i6">
-              <div class="carousel-caption d-none d-md-block">
-                <h5>Third slide label</h5>
-                <p>Some representative placeholder content for the third slide.</p>
-              </div>
-            </div>
-          </div>
-          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark"
-            data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Previous</span>
-          </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark"
-            data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Next</span>
-          </button>
         </div>
-      </div>
+    </main>
 
-    </div>
-    <div class="row">
-      <div class="col-4">
-        <h3 class="heading">Facebook Pages</h3>
-        <div id="fb">
-          <ul>
-            <li><img src="IMAGES/Radhuni.jpg" alt="Radhuni" width="75px"><a
-                href="https://www.facebook.com/radhuni.spices">Radhuni</a> <br><span style="font-size: x-small;">492.1K
-                followers</span></li>
-            <li><img src="IMAGES/Radhuni's Kitchen.jpg" alt="RK" width="75px"><a
-                href="https://www.facebook.com/Radhuniskitchenbd">Radhuni's Kitchen</a><br> <span style="font-size: x-small;">4.9K followers</span></li>
-            <li><img src="IMAGES/RUCHI.jpg" alt="RUCHI" width="75px"><a
-                href="https://www.facebook.com/ruchi.square">RUCHI</a> <br> <span style="font-size: x-small;">487.9K followers</span></li>
-            <li><img src="IMAGES/Chopstick Noodles.jpg" alt="CN" width="75px"><a
-                href="https://www.facebook.com/Chopstick.Noodles">Chopstick Noodles</a> <br> <span style="font-size: x-small;">224.7K followers</span></li>
-            <li><img src="IMAGES/Chashi.jpg" alt="Chashi" width="75px"><a
-                href="https://www.facebook.com/chashistaple">Chashi Staple</a> <br> <span style="font-size: x-small;">215.4K followers</span></li>
-            <li><img src="IMAGES/Aaram Juice.png" alt="Aaram" width="75px"><a
-                href="https://www.facebook.com/aaramjuice">Aaram Juice</a> <br> <span style="font-size: x-small;">69K followers</span></li>
-          </ul>
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <a href="#">Home</a><span class="sep">|</span>
+            <a href="#brands">Our Brands</a><span class="sep">|</span>
+            <a href="#">Global Presence</a><span class="sep">|</span>
+            <a href="#">Privacy Policy</a><span class="sep">|</span>
+            <a href="#">Contact</a>
+            <p class="mt-3 mb-0 small">&copy; 2026 Square Group. All Rights Reserved.</p>
         </div>
-      </div>
-      <div class="col-8">
-         <div class="container-fluid mt-5">
+    </footer>
 
-        <h2 class="text-center mb-4">Our Products</h2>
+    <!-- Target frame for Table / Form links -->
+    <iframe src="" name="R1" title="Page content"></iframe>
 
-        <div class="product-slider">
-
-            <div class="product-track">
-
-                <!-- Original Products -->
-
-                <div class="product">
-                    <div class="card">
-                        <img src="IMAGES/s chashi 1.jpg"
-                            class="card-img-top">
-                        <div class="card-body text-center">
-                            <h5>Product One</h5>
-                            <p>$100</p>
-                            <button class="btn btn-primary">Buy Now</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product">
-                    <div class="card">
-                        <img src="IMAGES/s ruchi 2.jpg"
-                            class="card-img-top">
-                        <div class="card-body text-center">
-                            <h5>Product Two</h5>
-                            <p>$150</p>
-                            <button class="btn btn-primary">Buy Now</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product">
-                    <div class="card">
-                        <img src="IMAGES/s chopstick 3.png"
-                            class="card-img-top">
-                        <div class="card-body text-center">
-                            <h5>Product Three</h5>
-                            <p>$200</p>
-                            <button class="btn btn-primary">Buy Now</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product">
-                    <div class="card">
-                        <img src="IMAGES/s holud 4.png"
-                            class="card-img-top">
-                        <div class="card-body text-center">
-                            <h5>Product Four</h5>
-                            <p>$250</p>
-                            <button class="btn btn-primary">Buy Now</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product">
-                    <div class="card">
-                        <img src="IMAGES/s morich 5.png"
-                            class="card-img-top">
-                        <div class="card-body text-center">
-                            <h5>Product Five</h5>
-                            <p>$300</p>
-                            <button class="btn btn-primary">Buy Now</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product">
-                    <div class="card">
-                        <img src="IMAGES/s oil 7.jpg"
-                            class="card-img-top">
-                        <div class="card-body text-center">
-                            <h5>Product Six</h5>
-                            <p>$350</p>
-                            <button class="btn btn-primary">Buy Now</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product">
-                    <div class="card">
-                        <img src="https://picsum.photos/300/200?random=7"
-                            class="card-img-top">
-                        <div class="card-body text-center">
-                            <h5>Product Seven</h5>
-                            <p>$400</p>
-                            <button class="btn btn-primary">Buy Now</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product">
-                    <div class="card">
-                        <img src="https://picsum.photos/300/200?random=8"
-                            class="card-img-top">
-                        <div class="card-body text-center">
-                            <h5>Product Eight</h5>
-                            <p>$450</p>
-                            <button class="btn btn-primary">Buy Now</button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Duplicate Products for Infinite Loop -->
-
-                <div class="product">
-                    <div class="card">
-                        <img src="https://picsum.photos/300/200?random=1"
-                            class="card-img-top">
-                        <div class="card-body text-center">
-                            <h5>Product One</h5>
-                            <p>$100</p>
-                            <button class="btn btn-primary">Buy Now</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product">
-                    <div class="card">
-                        <img src="https://picsum.photos/300/200?random=2"
-                            class="card-img-top">
-                        <div class="card-body text-center">
-                            <h5>Product Two</h5>
-                            <p>$150</p>
-                            <button class="btn btn-primary">Buy Now</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product">
-                    <div class="card">
-                        <img src="https://picsum.photos/300/200?random=3"
-                            class="card-img-top">
-                        <div class="card-body text-center">
-                            <h5>Product Three</h5>
-                            <p>$200</p>
-                            <button class="btn btn-primary">Buy Now</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product">
-                    <div class="card">
-                        <img src="https://picsum.photos/300/200?random=4"
-                            class="card-img-top">
-                        <div class="card-body text-center">
-                            <h5>Product Four</h5>
-                            <p>$250</p>
-                            <button class="btn btn-primary">Buy Now</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product">
-                    <div class="card">
-                        <img src="https://picsum.photos/300/200?random=5"
-                            class="card-img-top">
-                        <div class="card-body text-center">
-                            <h5>Product Five</h5>
-                            <p>$300</p>
-                            <button class="btn btn-primary">Buy Now</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product">
-                    <div class="card">
-                        <img src="https://picsum.photos/300/200?random=6"
-                            class="card-img-top">
-                        <div class="card-body text-center">
-                            <h5>Product Six</h5>
-                            <p>$350</p>
-                            <button class="btn btn-primary">Buy Now</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product">
-                    <div class="card">
-                        <img src="https://picsum.photos/300/200?random=7"
-                            class="card-img-top">
-                        <div class="card-body text-center">
-                            <h5>Product Seven</h5>
-                            <p>$400</p>
-                            <button class="btn btn-primary">Buy Now</button>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="product">
-                    <div class="card">
-                        <img src="https://picsum.photos/300/200?random=8"
-                            class="card-img-top">
-                        <div class="card-body text-center">
-                            <h5>Product Eight</h5>
-                            <p>$450</p>
-                            <button class="btn btn-primary">Buy Now</button>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-      </div>
-      <div class="col">
-        3 of 3
-      </div>
-    </div>
-  </div>
-
-
-
-
-  <iframe src="" frameborder="0" name="R1"></iframe>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-    crossorigin="anonymous"></script>
-
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
 </body>
 
 </html>

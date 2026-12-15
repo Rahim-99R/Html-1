@@ -83,7 +83,9 @@ iframe{
 }
 #fb ul li{
 box-sizing: border-box;
- border: 5px solid rgb(8, 100, 238);
+ border: 5px solid rgb(8, 100, 238)!important;
+ margin: 20px;
+
 }
 #fb ul li a {
     text-decoration: none;
@@ -123,7 +125,7 @@ box-sizing: border-box;
 
 .product img {
     width: 100%;
-    height: 180px;
+    height: 290px;
     object-fit: cover;
 }
 
@@ -167,4 +169,35 @@ box-sizing: border-box;
     .product {
         width: 100vw;
     }
+}
+#fly ul li{
+    list-style: none;
+}
+
+
+.product .card {
+    height: 100%;
+}
+
+.product .card img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    padding: 10px;
+}
+
+.product .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product .card-body .btn {
+    margin-top: auto;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
 }
